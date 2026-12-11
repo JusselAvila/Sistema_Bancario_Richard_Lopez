@@ -1,0 +1,6 @@
+out/
+.idea/
+*.iml
+node_modules/
+frontend/dist/
+web/
